@@ -1,0 +1,42 @@
+.card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.title {
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+.viewAll {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+.viewAll:hover {
+  text-decoration: underline;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.skeletonList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.skeletonRow {
+  height: 40px;
+  border-radius: var(--radius-sm);
+}

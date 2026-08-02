@@ -1,0 +1,28 @@
+.shell {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.main {
+  transition: margin-left var(--transition-base);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 900px) {
+  .main {
+    margin-left: 0 !important;
+  }
+}
+
+.content {
+  flex: 1;
+  padding: 28px;
+}
+
+@media (max-width: 640px) {
+  .content {
+    padding: 18px;
+  }
+}

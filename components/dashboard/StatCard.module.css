@@ -1,0 +1,61 @@
+.card {
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.iconBox {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.primary {
+  background: var(--color-primary-tint);
+  color: var(--color-primary);
+}
+.success {
+  background: var(--color-success-tint);
+  color: var(--color-success);
+}
+.danger {
+  background: var(--color-danger-tint);
+  color: var(--color-danger);
+}
+.warning {
+  background: var(--color-warning-tint);
+  color: var(--color-warning);
+}
+
+.textCol {
+  min-width: 0;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.value {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.valueSkeleton {
+  width: 48px;
+  height: 19px;
+}
